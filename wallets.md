@@ -36,3 +36,27 @@ While not end-user wallets, these are crucial for wallet development and for pow
 * **Early Stages:** The RGB ecosystem is still relatively young compared to other blockchain protocols. Expect ongoing development, new features, and potential changes.
 
 This list provides a starting point for exploring RGB protocol wallets. For the most current information and to contribute to the ecosystem, regularly check the official RGB project websites and the GitHub repositories of the LNP/BP Standards Association and related development teams.
+
+---
+
+# Key Players in RGB 0.11.1 Mainnet Launch
+
+On **July 17, 2025**, a coordinated launch of **RGB v0.11.1 on mainnet** was announced by several key players. This indicates a strong push for adoption and a certain level of readiness for real-world use cases, including stablecoins like Tether's USDT.
+
+| Entity | Primary Role/Involvement with RGB 0.11.1 |
+| :----- | :---------------------------------------- |
+| **Bitcoin Tribe** | **Wallet Provider:** Launched their wallet with support for RGB 0.11.1, enabling users to issue, send, receive, and trade digital assets on Bitcoin. They are a founding member of the newly formed **RGB Protocol Association**. Their recent updates confirm "Upgraded to rgb-lib 0.11.1.alpha.2." |
+| **LNFI** | **DeFi Platform / Ecosystem Integrator:** Explicitly integrated the RGB Protocol to enable scalable, programmable assets on Bitcoin for DeFi functionalities and trading. They are also a founding member of the **RGB Protocol Association**. |
+| **Thunderstack** | **Ecosystem Supporter / Core Contributor:** A founding member of the **RGB Protocol Association**, indicating their commitment to funding and strategically supporting RGB development and adoption. |
+| **Iris Wallet** | **Mobile Wallet Provider:** Launched their Android wallet with mainnet support for RGB v0.11.1. Developed by the team at Bitfinex, a major backer and contributor to RGB. They are also linked to the **RGB Protocol Association**. |
+| **Bitfinex** | **Key Backer & Contributor:** While not a wallet themselves, Bitfinex (via their team developing Iris Wallet and their role as a founding member of the **RGB Protocol Association**) is a significant driving force behind the 0.11.1 mainnet launch, especially regarding USDT integration. |
+| **Tether (USDT)** | **First Real-World Application:** USDT is announced as the first real-world stablecoin to be issued and transferable on Bitcoin via the RGB Protocol 0.11.1, demonstrating a major use case. |
+| **RGB Protocol Association** | **New Industry Alliance:** Formed to accelerate the development and adoption of the RGB protocol through funding (grants, sponsorships) and strategic support for developers and projects. All the listed entities are founding members of this association. |
+
+---
+
+### Contextual Notes:
+
+* **RGB Protocol Association vs. LNP/BP Standards Association:** It's worth noting that recent news (as of July 17, 2025) indicates the formation of the **RGB Protocol Association** (with members like Bitfinex, Bitcoin Tribe, LNFI, Thunderstack) focused on accelerating development and adoption of RGB, specifically pushing for the `v0.11.1` mainnet launch. This exists alongside the **LNP/BP Standards Association**, which has been the primary maintainer of the core RGB protocol (`rgb-core`), and has announced the release of `v0.12`. This suggests potentially different strategic approaches or even a "silent war" as one source puts it, but ultimately signifies a vibrant and rapidly evolving ecosystem.
+* **Client-Side Validation:** The success of RGB relies on client-side validation, meaning the wallets themselves are crucial for verifying asset history off-chain, ensuring privacy and scalability.
+* **Focus on Mainnet:** The emphasis on a "mainnet-ready" 0.11.1 means these entities are pushing for real-world usage beyond testnets.
