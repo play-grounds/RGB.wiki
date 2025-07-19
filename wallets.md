@@ -60,3 +60,8 @@ On **July 17, 2025**, a coordinated launch of **RGB v0.11.1 on mainnet** was ann
 * **RGB Protocol Association vs. LNP/BP Standards Association:** It's worth noting that recent news (as of July 17, 2025) indicates the formation of the **RGB Protocol Association** (with members like Bitfinex, Bitcoin Tribe, LNFI, Thunderstack) focused on accelerating development and adoption of RGB, specifically pushing for the `v0.11.1` mainnet launch. This exists alongside the **LNP/BP Standards Association**, which has been the primary maintainer of the core RGB protocol (`rgb-core`), and has announced the release of `v0.12`. This suggests potentially different strategic approaches or even a "silent war" as one source puts it, but ultimately signifies a vibrant and rapidly evolving ecosystem.
 * **Client-Side Validation:** The success of RGB relies on client-side validation, meaning the wallets themselves are crucial for verifying asset history off-chain, ensuring privacy and scalability.
 * **Focus on Mainnet:** The emphasis on a "mainnet-ready" 0.11.1 means these entities are pushing for real-world usage beyond testnets.
+
+### Other Software
+
+- Ray Wallet
+- kaleidoswap
