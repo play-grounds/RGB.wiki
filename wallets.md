@@ -65,3 +65,4 @@ On **July 17, 2025**, a coordinated launch of **RGB v0.11.1 on mainnet** was ann
 
 - Ray Wallet
 - kaleidoswap
+- https://github.com/RGB-Tools/rgb-lightning-node
